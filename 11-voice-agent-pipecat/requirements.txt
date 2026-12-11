@@ -1,0 +1,8 @@
+# Pipecat 1.17 voice pipeline: Groq STT/LLM/TTS, Silero VAD, SmallWebRTC + dev runner with the prebuilt client
+pipecat-ai[groq,silero,webrtc,runner]>=1.17,<2
+python-dotenv>=1.0
+# dashboard
+streamlit>=1.50
+pandas>=2.2
+plotly>=5.22
+pytest>=8.0

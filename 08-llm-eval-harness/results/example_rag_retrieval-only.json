@@ -1,0 +1,204 @@
+{
+  "suite": "rag",
+  "mode": "retrieval-only",
+  "metrics": {
+    "retrieval.hit_rate@4": 1.0,
+    "retrieval.recall@4": 1.0,
+    "retrieval.mrr": 0.9545
+  },
+  "examples": [
+    {
+      "id": "rag-01",
+      "question": "How many days of annual leave can I carry forward?",
+      "category": "answerable",
+      "retrieved": [
+        "hr_leave_policy.md",
+        "hr_leave_policy.md",
+        "product_faq.md",
+        "it_security_policy.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-02",
+      "question": "How many paid sick days do employees get per year?",
+      "category": "answerable",
+      "retrieved": [
+        "hr_leave_policy.md",
+        "hr_leave_policy.md",
+        "it_security_policy.md",
+        "product_faq.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-03",
+      "question": "How long is parental leave for non-birthing parents?",
+      "category": "answerable",
+      "retrieved": [
+        "hr_leave_policy.md",
+        "hr_leave_policy.md",
+        "it_security_policy.md",
+        "product_faq.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-04",
+      "question": "For how many days a year can I work from anywhere?",
+      "category": "answerable",
+      "retrieved": [
+        "hr_leave_policy.md",
+        "hr_leave_policy.md",
+        "it_security_policy.md",
+        "product_faq.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-05",
+      "question": "What is the minimum password length?",
+      "category": "answerable",
+      "retrieved": [
+        "it_security_policy.md",
+        "it_security_policy.md",
+        "product_faq.md",
+        "product_faq.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-06",
+      "question": "How quickly must a security incident be reported?",
+      "category": "answerable",
+      "retrieved": [
+        "it_security_policy.md",
+        "it_security_policy.md",
+        "hr_leave_policy.md",
+        "product_faq.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-07",
+      "question": "Can I use public Wi-Fi when working remotely?",
+      "category": "answerable",
+      "retrieved": [
+        "it_security_policy.md",
+        "it_security_policy.md",
+        "hr_leave_policy.md",
+        "hr_leave_policy.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-08",
+      "question": "What does error NI-429 mean?",
+      "category": "answerable",
+      "retrieved": [
+        "product_faq.md",
+        "product_faq.md",
+        "it_security_policy.md",
+        "it_security_policy.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-09",
+      "question": "How much does the Growth plan cost?",
+      "category": "answerable",
+      "retrieved": [
+        "product_faq.md",
+        "product_faq.md",
+        "hr_leave_policy.md",
+        "it_security_policy.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-10",
+      "question": "How long is query history retained on the Starter plan?",
+      "category": "answerable",
+      "retrieved": [
+        "product_faq.md",
+        "hr_leave_policy.md",
+        "it_security_policy.md",
+        "product_faq.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": "rag-11",
+      "question": "Within what time is access for leavers revoked?",
+      "category": "answerable",
+      "retrieved": [
+        "hr_leave_policy.md",
+        "it_security_policy.md",
+        "hr_leave_policy.md",
+        "product_faq.md"
+      ],
+      "hit@k": 1.0,
+      "recall@k": 1.0,
+      "rr": 0.5
+    },
+    {
+      "id": "rag-12",
+      "question": "What is the CEO's favourite colour?",
+      "category": "unanswerable",
+      "retrieved": [
+        "product_faq.md",
+        "it_security_policy.md",
+        "it_security_policy.md",
+        "product_faq.md"
+      ],
+      "hit@k": NaN,
+      "recall@k": NaN,
+      "rr": NaN
+    },
+    {
+      "id": "rag-13",
+      "question": "What is the office address in London?",
+      "category": "unanswerable",
+      "retrieved": [
+        "it_security_policy.md",
+        "it_security_policy.md",
+        "product_faq.md",
+        "hr_leave_policy.md"
+      ],
+      "hit@k": NaN,
+      "recall@k": NaN,
+      "rr": NaN
+    }
+  ],
+  "run_id": "20261202T224901",
+  "config": {
+    "provider": "groq",
+    "model": "n/a (retrieval only)",
+    "limit": null
+  },
+  "timestamp": "2026-12-02T22:49:03.925214+00:00",
+  "gate": {
+    "passed": true,
+    "failures": []
+  }
+}

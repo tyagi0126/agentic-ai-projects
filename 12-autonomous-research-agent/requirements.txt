@@ -1,0 +1,16 @@
+# Agent graph, durable checkpoints
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=2.0
+langchain-core>=1.0
+# LLM providers (pick one with LLM_PROVIDER; "demo" needs none)
+langchain-groq>=1.0
+langchain-openai>=1.0
+# Tools
+httpx>=0.27
+beautifulsoup4>=4.12
+ddgs>=9.0
+# UI
+streamlit>=1.50
+pandas>=2.2
+python-dotenv>=1.0
+pytest>=8.0

@@ -1,0 +1,16 @@
+{
+  "rag": {
+    "retrieval.hit_rate@4": 0.9,
+    "retrieval.mrr": 0.75,
+    "answer.fact_recall": 0.8,
+    "answer.abstention_accuracy": 0.85,
+    "judge.correctness": 0.75,
+    "judge.faithfulness": 0.8,
+    "answer.latency_ms_p95": 15000
+  },
+  "sql": {
+    "sql.execution_accuracy": 0.8,
+    "sql.executable_rate": 0.95,
+    "sql.latency_ms_p95": 20000
+  }
+}

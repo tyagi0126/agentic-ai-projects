@@ -1,0 +1,18 @@
+# harness + dashboard
+streamlit>=1.50
+pandas>=2.2
+plotly>=5.22
+python-dotenv>=1.0
+pytest>=8.0
+# systems under test: 01-agentic-rag-langgraph and 02-nl2sql-agent
+langgraph>=1.0
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-groq>=1.0
+langchain-openai>=1.0
+fastembed>=0.7
+faiss-cpu>=1.9
+rank-bm25>=0.2.2
+pypdf>=5.0
+numpy>=1.26
+sqlglot>=25.0

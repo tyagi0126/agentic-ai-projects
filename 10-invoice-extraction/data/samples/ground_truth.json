@@ -1,0 +1,175 @@
+{
+  "inv_001_acme_cloud_usd.pdf": {
+    "vendor_tax_id": "EIN 84-2219034",
+    "vendor_address": "500 Market St, San Francisco, CA 94105",
+    "due_date": "2026-10-31",
+    "po_number": "PO-7781",
+    "payment_terms": "Net 30",
+    "vendor_name": "Acme Cloud Services Inc.",
+    "customer_name": "Lumen Analytics LLC",
+    "invoice_number": "ACS-2026-10482",
+    "invoice_date": "2026-10-01",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Cloud compute – Standard tier (hours)",
+        "quantity": 720,
+        "unit_price": 0.42,
+        "amount": 302.4
+      },
+      {
+        "description": "Managed PostgreSQL – 200 GB",
+        "quantity": 1,
+        "unit_price": 180.0,
+        "amount": 180.0
+      },
+      {
+        "description": "Premium support (monthly)",
+        "quantity": 1,
+        "unit_price": 249.0,
+        "amount": 249.0
+      }
+    ],
+    "subtotal": 731.4,
+    "discount": 0.0,
+    "tax_rate": 8.25,
+    "tax_amount": 60.34,
+    "total": 791.74
+  },
+  "inv_002_shakti_traders_inr.pdf": {
+    "vendor_tax_id": "27AAPCS1234K1Z5",
+    "vendor_address": "Plot 14, MIDC Bhosari, Pune, Maharashtra 411026",
+    "due_date": "2026-10-04",
+    "po_number": null,
+    "payment_terms": "30 days",
+    "vendor_name": "Shakti Traders Pvt. Ltd.",
+    "customer_name": "Varun Infra Projects",
+    "invoice_number": "ST/25-26/0917",
+    "invoice_date": "2026-09-04",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Industrial safety helmets (ISI)",
+        "quantity": 120,
+        "unit_price": 450.0,
+        "amount": 54000.0
+      },
+      {
+        "description": "Hi-vis reflective jackets",
+        "quantity": 120,
+        "unit_price": 380.0,
+        "amount": 45600.0
+      },
+      {
+        "description": "Steel-toe safety boots",
+        "quantity": 60,
+        "unit_price": 1850.0,
+        "amount": 111000.0
+      }
+    ],
+    "subtotal": 210600.0,
+    "discount": 5000.0,
+    "tax_rate": 18.0,
+    "tax_amount": 37008.0,
+    "total": 242608.0
+  },
+  "inv_003_northwind_eur_error.pdf": {
+    "vendor_tax_id": "DE298374615",
+    "vendor_address": "Friedrichstraße 88, 10117 Berlin",
+    "due_date": "2026-11-26",
+    "po_number": null,
+    "payment_terms": "14 Tage netto",
+    "vendor_name": "Northwind Beratung GmbH",
+    "customer_name": "Helios Retail SE",
+    "invoice_number": "NW-26-0388",
+    "invoice_date": "2026-11-12",
+    "currency": "EUR",
+    "line_items": [
+      {
+        "description": "Beratung / consulting days",
+        "quantity": 6,
+        "unit_price": 1150.0,
+        "amount": 6900.0
+      },
+      {
+        "description": "Workshop materials",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "amount": 320.0
+      }
+    ],
+    "subtotal": 7220.0,
+    "discount": 0.0,
+    "tax_rate": 19.0,
+    "tax_amount": 1371.8,
+    "total": 9691.8
+  },
+  "inv_004_bluefin_receipt.png": {
+    "vendor_tax_id": "GB 284 1937 22",
+    "vendor_address": null,
+    "due_date": "2026-12-04",
+    "po_number": null,
+    "payment_terms": "Due in 14 days",
+    "vendor_name": "Bluefin Studio Ltd",
+    "customer_name": "Harbour Coffee Co.",
+    "invoice_number": "BF-1123",
+    "invoice_date": "2026-11-20",
+    "currency": "GBP",
+    "line_items": [
+      {
+        "description": "Website maintenance retainer",
+        "quantity": 1,
+        "unit_price": 650.0,
+        "amount": 650.0
+      },
+      {
+        "description": "Stock photo licences",
+        "quantity": 4,
+        "unit_price": 35.0,
+        "amount": 140.0
+      }
+    ],
+    "subtotal": 790.0,
+    "discount": 0.0,
+    "tax_rate": 20.0,
+    "tax_amount": 158.0,
+    "total": 948.0
+  },
+  "inv_005_scanned_kite.pdf": {
+    "vendor_tax_id": null,
+    "vendor_address": null,
+    "due_date": null,
+    "po_number": null,
+    "payment_terms": "Paid by card",
+    "vendor_name": "Kite & Tide Outfitters",
+    "customer_name": "Priya Raman",
+    "invoice_number": "KT-5521",
+    "invoice_date": "2026-08-15",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Kite surfing lessons (2h)",
+        "quantity": 3,
+        "unit_price": 120.0,
+        "amount": 360.0
+      },
+      {
+        "description": "Board rental (day)",
+        "quantity": 2,
+        "unit_price": 45.0,
+        "amount": 90.0
+      },
+      {
+        "description": "Wetsuit rental (day)",
+        "quantity": 2,
+        "unit_price": 15.0,
+        "amount": 30.0
+      }
+    ],
+    "subtotal": 480.0,
+    "discount": 0.0,
+    "tax_rate": null,
+    "tax_amount": 0.0,
+    "total": 480.0
+  }
+}

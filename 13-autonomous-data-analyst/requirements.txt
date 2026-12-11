@@ -1,0 +1,11 @@
+# Agents (typed outputs, tools, validators); pick a provider with LLM_PROVIDER ("demo" needs none)
+pydantic-ai-slim[groq,openai]>=2.0
+pydantic>=2.7
+# Analysis + sandbox
+pandas>=2.2
+numpy>=1.26
+# UI
+streamlit>=1.50
+plotly>=5.22
+python-dotenv>=1.0
+pytest>=8.0

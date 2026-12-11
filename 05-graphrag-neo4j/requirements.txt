@@ -1,0 +1,12 @@
+langgraph>=1.0
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-groq>=1.0
+langchain-openai>=1.0
+neo4j>=5.20
+fastembed>=0.7
+streamlit>=1.50
+pyvis>=0.3
+pandas>=2.2
+python-dotenv>=1.0
+pytest>=8.0

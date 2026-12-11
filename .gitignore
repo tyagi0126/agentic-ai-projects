@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+
+# generated at runtime
+02-nl2sql-agent/data/*.db
+04-llamaindex-doc-intelligence/storage/
+04-llamaindex-doc-intelligence/uploads/
+06-mcp-ops-copilot/data/
+08-llm-eval-harness/results/*
+!08-llm-eval-harness/results/.gitkeep
+!08-llm-eval-harness/results/example_*
+09-xgboost-shap-agent/artifacts/
+10-invoice-extraction/data/approved.db
+11-voice-agent-pipecat/data/*.db
+12-autonomous-research-agent/data/*.db*
+12-autonomous-research-agent/data/report_*.md
+13-autonomous-data-analyst/data/*.db*
+13-autonomous-data-analyst/data/orders.csv
+13-autonomous-data-analyst/data/report_*.md
